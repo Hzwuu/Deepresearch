@@ -166,3 +166,15 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Local editor and OS files
+.idea/
+.vscode/
+*.lnk
+Thumbs.db
+
+# Local LangGraph/runtime state
+
+# Secrets
+.env.*
+!.env.example
